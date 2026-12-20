@@ -78,10 +78,6 @@ nav [aria-current] {
   padding-block: .75rem;
 }
 
-.archive time {
-  display: block;
-}
-
 code {
   padding: .1em .2em;
   background: #e8eef8;

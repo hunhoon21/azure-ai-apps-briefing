@@ -4,12 +4,15 @@ layout: default
 <h1>{{ site.title | escape }}</h1>
 <p>{{ site.description | escape }}</p>
 
-{% assign latest = site.posts.first %}
+{% for series in site.series_labels %}
+{% assign series_key = series[0] %}
+{% assign latest = site.posts | where: "series", series_key | first %}
 {% if latest %}
-<section class="latest" aria-labelledby="latest-title">
-  <h2 id="latest-title">최신 브리핑</h2>
+<section class="latest" aria-labelledby="latest-{{ series_key }}">
+  <h2 id="latest-{{ series_key }}">최신 {{ series[1] }} 브리핑</h2>
   <p class="meta">집계 기간: {{ latest.period | escape }} (한국 표준시)</p>
   <h3><a href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a></h3>
   <p>{{ latest.description | escape }}</p>
 </section>
 {% endif %}
+{% endfor %}

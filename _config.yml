@@ -1,16 +1,20 @@
-title: Azure AI Apps 주간 브리핑
-description: Azure AI 앱 운영에 영향을 주는 변경과 공개 사용자 경험
+title: Azure AI Apps 브리핑
+description: Azure·AI 앱·개발 도구의 변경과 공개 사용자 경험
 lang: ko
 baseurl: /azure-ai-apps-briefing
 timezone: Asia/Seoul
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
+series_labels:
+  daily: 일간
+  weekly: 주간
 defaults:
   - scope:
       path: ""
       type: posts
     values:
       layout: post
+      series: weekly
 
 exclude:
   - README.md

@@ -6,6 +6,6 @@ permalink: /archive/
 <h1>{{ page.title | escape }}</h1>
 <ul class="archive">
 {% for post in site.posts %}
-  <li><time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+  <li><div class="meta">{{ site.series_labels[post.series] }} · <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y-%m-%d' }}</time></div> <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
 {% endfor %}
 </ul>
